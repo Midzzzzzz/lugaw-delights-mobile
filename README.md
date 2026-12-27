@@ -1,4 +1,4 @@
-# Lugaw Delights mobile apps
+﻿# Lugaw Delights mobile apps
 
 Android apps for Lugaw Delights, built with [Capacitor](https://capacitorjs.com). They use the **same Firebase project** as the website (https://lugawdelights.netlify.app), so orders, riders and payouts are shared.
 
@@ -8,15 +8,15 @@ The website lives in a separate folder (`lugaw-app`) and is not changed by anyth
 
 | Folder | App | Status |
 |---|---|---|
-| `rider/` | Lugaw Delights Rider (`com.lugawdelights.rider`) | First test version |
-| `customer/` | Lugaw Delights (`com.lugawdelights.app`), customer ordering | First test version |
-| `seller/` | Lugaw Delights Seller (`com.lugawdelights.seller`) | First test version |
-| `owner/` | Lugaw Delights Owner (`com.lugawdelights.owner`) | First test version |
-| `kitchen/` | Lugaw Delights Kitchen (`com.lugawdelights.kitchen`), kitchen staff page | First test version |
+| `rider/` | Lugaw Delights Rider (`com.lugawdelights.rider`) | No longer used (Dec 28, 2026): the seller marks the food served or ready |
+| `customer/` | Lugaw Delights (`com.lugawdelights.app`), customer ordering | No longer used (Dec 28, 2026): the seller marks the food served or ready |
+| `seller/` | Lugaw Delights Seller (`com.lugawdelights.seller`) | No longer used (Dec 28, 2026): the seller marks the food served or ready |
+| `owner/` | Lugaw Delights Owner (`com.lugawdelights.owner`) | No longer used (Dec 28, 2026): the seller marks the food served or ready |
+| `kitchen/` | Lugaw Delights Kitchen (`com.lugawdelights.kitchen`), kitchen staff page | No longer used (Dec 28, 2026): the seller marks the food served or ready |
 
 ## How the rider app is made
 
-`rider/www/` is a copy of the website's rider page (`rider.html` → `index.html`) and the shared files it needs, with small app changes:
+`rider/www/` is a copy of the website's rider page (`rider.html` â†’ `index.html`) and the shared files it needs, with small app changes:
 
 - documents and full-size photos open in a full-screen panel instead of a new window
 - "Order food" opens the live ordering site
